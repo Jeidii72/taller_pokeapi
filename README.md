@@ -1,17 +1,12 @@
-# [Professional Card](https://elliotgaramendi.github.io/professional-card/)
-
-[![Professional Card](https://i.postimg.cc/Kj0n9C4f/elliotgaramendi-card.png)](https://elliotgaramendi.github.io/professional-card/)
-
 ## 📜 Descripción 📜
 👨‍💻 API desarrollada con FastAPI que consume datos de la PokéAPI pública. El sistema procesa información técnica de Pokémon para devolver una respuesta estructurada y limpia , ideal para aplicaciones que requieren ID, nombre normalizado e imagen oficial. Proyecto basado en la arquitectura de capas (Rutas, Controladores y Servicios) vista en clase
-Entrega el identificador único, el nombre oficial (normalizado a mayúsculas) y el enlace directo a la imagen frontal.
-Está diseñada para alimentar aplicaciones de catálogo, enciclopedias digitales (Pokédex) o sistemas de tarjetas coleccionables que requieran datos ligeros y procesados 👨‍💻
+Esta aplicación es un middleware desarrollado en FastAPI que consume datos de la PokeAPI. Su objetivo es proporcionar información técnica simplificada (ID, nombre, tipos ) de cualquier Pokémon de forma estructurada para facilitar su uso en aplicaciones clientes 👨‍💻
 
 ## 💻 Instalación 💻
 Ubicarse en la carpeta que contendrá el proyecto localmente.
 
 Abrir la terminal de comandos y ejecutar:
-    git clone https://github.com/tu-usuario/taller_pokeapi.git
+    git clone https://github.com/Jeidii72/taller_pokeapi.git
     cd taller_pokeapi
     pip install fastapi uvicorn httpx
     uvicorn app.main:app --reload
@@ -40,6 +35,6 @@ Uvicorn,Actual,Servidor ASGI para ejecutar la aplicación.
 }
 
 ## ❌ Manejo de Errores 
-    Código 404: Ocurre si el Pokémon no existe en la API externa.
+    Código 404: Ppkemon no encontrado.
     Respuesta: {"detail": "No encontrado"}.
-    Explicación: Se valida la respuesta del servicio; si es nula, el controlador lanza la excepción
+    Explicación: Ocurre cuando el nombre ingresado no existe en los registros de la PokéAPI
